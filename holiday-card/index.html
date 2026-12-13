@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making Our Holiday Card</title>
+<meta name="description" content="How we printed our holiday card by hand, in five steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f7f2e8;
+    --ink: #1f2a24;
+    --muted: #6b6f68;
+    --red: #b3322b;
+    --green: #2f5d46;
+    --line: #e3dccd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 "Inter", system-ui, sans-serif;
+  }
+  header {
+    text-align: center;
+    padding: 72px 20px 40px;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    color: var(--red);
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(36px, 7vw, 60px);
+    line-height: 1.1;
+    margin: 12px 0 10px;
+  }
+  header p { color: var(--muted); margin: 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 80px; }
+  .step {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .step:last-child { border-bottom: 0; }
+  .num {
+    display: inline-block;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--green);
+    color: #fff;
+    text-align: center;
+    line-height: 40px;
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .step:nth-child(even) .num { background: var(--red); }
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 30px;
+    margin: 0 0 18px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .grid.four { grid-template-columns: repeat(2, 1fr); }
+  .grid a:first-child { grid-column: 1 / -1; }
+  .grid.four a:first-child { grid-column: auto; }
+  .grid a { display: block; }
+  .grid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 6px 20px rgba(31, 42, 36, .12);
+    background: #ebe4d6;
+  }
+  .grid a:first-child img { aspect-ratio: 4 / 3; }
+  .grid.four a:first-child img { aspect-ratio: 3 / 4; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 0 20px 48px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Happy Holidays 2026</div>
+  <h1>Making Our Holiday Card</h1>
+  <p>Printed by hand, one card at a time.</p>
+</header>
+
+<main>
+  <section class="step">
+    <div class="num">1</div>
+    <h2>Create the jig</h2>
+    <div class="grid">
+      <a href="images/step1-c.jpg"><img src="images/step1-c.jpg" alt="The cardboard jig holding the carved block" loading="lazy"></a>
+      <a href="images/step1-a.jpg"><img src="images/step1-a.jpg" alt="Cutting the cardboard for the jig" loading="lazy"></a>
+      <a href="images/step1-b.jpg"><img src="images/step1-b.jpg" alt="Trimming the jig to size" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">2</div>
+    <h2>Apply the ink</h2>
+    <div class="grid">
+      <a href="images/step2-a.jpg"><img src="images/step2-a.jpg" alt="Rolling green ink onto the block" loading="lazy"></a>
+      <a href="images/step2-b.jpg"><img src="images/step2-b.jpg" alt="Inking the block together" loading="lazy"></a>
+      <a href="images/step2-c.jpg"><img src="images/step2-c.jpg" alt="The inked block in the jig" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">3</div>
+    <h2>Carefully place the paper</h2>
+    <div class="grid four">
+      <a href="images/step3-a.jpg"><img src="images/step3-a.jpg" alt="Lining up the paper over the block" loading="lazy"></a>
+      <a href="images/step3-b.jpg"><img src="images/step3-b.jpg" alt="Setting the paper down" loading="lazy"></a>
+      <a href="images/step3-c.jpg"><img src="images/step3-c.jpg" alt="Placing the paper in the jig" loading="lazy"></a>
+      <a href="images/step3-d.jpg"><img src="images/step3-d.jpg" alt="Lining up the paper" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">4</div>
+    <h2>Press down evenly</h2>
+    <div class="grid">
+      <a href="images/step4-a.jpg"><img src="images/step4-a.jpg" alt="Pressing with the baren" loading="lazy"></a>
+      <a href="images/step4-b.jpg"><img src="images/step4-b.jpg" alt="Pressing down with the baren" loading="lazy"></a>
+      <a href="images/step4-c.jpg"><img src="images/step4-c.jpg" alt="Pressing with the baren" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">5</div>
+    <h2>Carefully take it off</h2>
+    <div class="grid">
+      <a href="images/step5-b.jpg"><img src="images/step5-b.jpg" alt="A finished print" loading="lazy"></a>
+      <a href="images/step5-a.jpg"><img src="images/step5-a.jpg" alt="Peeling the paper off the block" loading="lazy"></a>
+      <a href="images/step5-c.jpg"><img src="images/step5-c.jpg" alt="Holding up a finished card" loading="lazy"></a>
+    </div>
+  </section>
+  <section class="step">
+    <div class="num">&#10052;</div>
+    <h2>The finished cards</h2>
+    <div class="grid four">
+      <a href="images/done-a.jpg"><img src="images/done-a.jpg" alt="A table full of finished cards" loading="lazy"></a>
+      <a href="images/done-b.jpg"><img src="images/done-b.jpg" alt="Showing off a finished card" loading="lazy"></a>
+      <a href="images/done-c.jpg"><img src="images/done-c.jpg" alt="Celebrating a good print" loading="lazy"></a>
+      <a href="images/done-d.jpg"><img src="images/done-d.jpg" alt="Cards drying on the table" loading="lazy"></a>
+    </div>
+  </section>
+</main>
+
+<footer>Made with love by the Kangs</footer>
+</body>
+</html>
