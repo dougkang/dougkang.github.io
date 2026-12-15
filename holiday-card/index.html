@@ -77,6 +77,9 @@
   .grid a:first-child { grid-column: 1 / -1; }
   .grid.four a:first-child { grid-column: auto; }
   .grid a { display: block; }
+  .grid.one { grid-template-columns: 1fr; max-width: 460px; }
+  .grid.one a:first-child img { aspect-ratio: auto; }
+  .caption { color: var(--muted); margin: -8px 0 18px; }
   .grid img {
     display: block;
     width: 100%;
@@ -106,7 +109,17 @@
 <main>
   <section class="step">
     <div class="num">1</div>
-    <h2>Create the jig</h2>
+    <h2>Carve the stamp</h2>
+    <p class="caption">Come up with the design and carve it out of rubber, done by yours truly.</p>
+    <div class="grid one">
+      <a href="images/carve.jpg"><img src="images/carve.jpg" alt="The carved rubber stamp next to a black test print" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">2</div>
+    <h2>Build the jig</h2>
+    <p class="caption">Ari builds the jig for accurate placement.</p>
     <div class="grid">
       <a href="images/step1-c.jpg"><img src="images/step1-c.jpg" alt="The cardboard jig holding the carved block" loading="lazy"></a>
       <a href="images/step1-a.jpg"><img src="images/step1-a.jpg" alt="Cutting the cardboard for the jig" loading="lazy"></a>
@@ -115,8 +128,9 @@
   </section>
 
   <section class="step">
-    <div class="num">2</div>
+    <div class="num">3</div>
     <h2>Apply the ink</h2>
+    <p class="caption">Doug applies the ink evenly using a roller.</p>
     <div class="grid">
       <a href="images/step2-a.jpg"><img src="images/step2-a.jpg" alt="Rolling green ink onto the block" loading="lazy"></a>
       <a href="images/step2-b.jpg"><img src="images/step2-b.jpg" alt="Inking the block together" loading="lazy"></a>
@@ -125,8 +139,9 @@
   </section>
 
   <section class="step">
-    <div class="num">3</div>
-    <h2>Carefully place the paper</h2>
+    <div class="num">4</div>
+    <h2>Carefully place the card</h2>
+    <p class="caption">Place the card carefully onto the stamp, using the jig as a guide.</p>
     <div class="grid four">
       <a href="images/step3-a.jpg"><img src="images/step3-a.jpg" alt="Lining up the paper over the block" loading="lazy"></a>
       <a href="images/step3-b.jpg"><img src="images/step3-b.jpg" alt="Setting the paper down" loading="lazy"></a>
@@ -136,8 +151,9 @@
   </section>
 
   <section class="step">
-    <div class="num">4</div>
+    <div class="num">5</div>
     <h2>Press down evenly</h2>
+    <p class="caption">Press down evenly to make sure the ink is applied.</p>
     <div class="grid">
       <a href="images/step4-a.jpg"><img src="images/step4-a.jpg" alt="Pressing with the baren" loading="lazy"></a>
       <a href="images/step4-b.jpg"><img src="images/step4-b.jpg" alt="Pressing down with the baren" loading="lazy"></a>
@@ -146,7 +162,7 @@
   </section>
 
   <section class="step">
-    <div class="num">5</div>
+    <div class="num">6</div>
     <h2>Carefully take it off</h2>
     <div class="grid">
       <a href="images/step5-b.jpg"><img src="images/step5-b.jpg" alt="A finished print" loading="lazy"></a>
@@ -155,13 +171,13 @@
     </div>
   </section>
   <section class="step">
-    <div class="num">&#10052;</div>
-    <h2>The finished cards</h2>
+    <div class="num">7</div>
+    <h2>Let the finished cards dry!</h2>
     <div class="grid four">
+      <a href="images/done-d.jpg"><img src="images/done-d.jpg" alt="Cards drying on the table" loading="lazy"></a>
       <a href="images/done-a.jpg"><img src="images/done-a.jpg" alt="A table full of finished cards" loading="lazy"></a>
       <a href="images/done-b.jpg"><img src="images/done-b.jpg" alt="Showing off a finished card" loading="lazy"></a>
       <a href="images/done-c.jpg"><img src="images/done-c.jpg" alt="Celebrating a good print" loading="lazy"></a>
-      <a href="images/done-d.jpg"><img src="images/done-d.jpg" alt="Cards drying on the table" loading="lazy"></a>
     </div>
   </section>
 </main>
